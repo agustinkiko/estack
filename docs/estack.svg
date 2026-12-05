@@ -38,7 +38,7 @@
 <text class="f tag" x="40" y="50" fill="#FFFFFF" fill-opacity="0.8">ESTACK · RULES AND SKILLS FOR CODING AGENTS</text>
 <text class="f" x="40" y="98" font-size="34" font-weight="800" fill="#FFFFFF">One rule set.</text>
 <text class="f" x="40" y="140" font-size="34" font-weight="800" fill="#FFFFFF">Every repo. Better each lap.</text>
-<text class="f" x="40" y="186" font-size="17" fill="#FFFFFF" fill-opacity="0.88">1 plugin · 29 skills · 1 rules file · 3 files per repo</text>
+<text class="f" x="40" y="186" font-size="17" fill="#FFFFFF" fill-opacity="0.88">1 plugin · 33 skills · 1 agent · 3 files per repo</text>
 <rect class="tile" x="608" y="16" width="576" height="416" rx="20"/>
 <circle cx="637" cy="45.5" r="4.5" fill="#FFFFFF" stroke="#635BFF" stroke-width="1.6"/>
 <text class="f tag" x="650" y="50" fill="#635BFF">THE MAP</text>
@@ -52,7 +52,7 @@
 <path class="ln" d="M460,30 L460,10 L90,10 L90,30" stroke="url(#gLoopTop)" stroke-opacity="0.55"/>
 <rect class="box" x="10" y="30" width="160" height="110" rx="12"/>
 <text class="f" x="24" y="54" font-size="16" font-weight="700" fill="#0A2540">estack</text>
-<text class="m mono" x="24" y="80">rules.md</text><text class="m mono" x="24" y="102">29 skills</text><text class="m mono" x="24" y="124">platforms/*.md</text>
+<text class="m mono" x="24" y="80">rules.md</text><text class="m mono" x="24" y="102">33 skills</text><text class="m mono" x="24" y="124">platforms/*.md</text>
 <rect class="box" x="10" y="170" width="160" height="116" rx="12"/>
 <text class="f" x="24" y="194" font-size="16" font-weight="700" fill="#0A2540">your repo</text>
 <text class="m mono" x="24" y="220">AGENTS.md</text><text class="m mono" x="24" y="242">settings.json</text><text class="m mono" x="24" y="264">CLAUDE.md</text>
@@ -93,7 +93,7 @@
 <circle cx="50" cy="328" r="6" fill="#FFFFFF" stroke="#635BFF" stroke-width="1.6">
 <animate attributeName="fill" calcMode="discrete" values="#635BFF;#FFFFFF" keyTimes="0;0.3333" dur="6s" repeatCount="indefinite"/>
 </circle>
-<text class="m mono" x="72" y="333" font-size="15">init-repo.sh &lt;path&gt;</text>
+<text class="m mono" x="72" y="333" font-size="15">/estack:setup-estack</text>
 <circle cx="50" cy="364" r="6" fill="#FFFFFF" stroke="#0A9C8C" stroke-width="1.6">
 <animate attributeName="fill" calcMode="discrete" values="#FFFFFF;#0A9C8C;#FFFFFF" keyTimes="0;0.3333;0.6667" dur="6s" repeatCount="indefinite"/>
 </circle>
@@ -104,7 +104,7 @@
 <text class="f mono" x="72" y="405" font-size="15">commit, open Claude Code</text>
 <rect class="tile" x="312" y="232" width="280" height="200" rx="20"/>
 <circle cx="341" cy="261.5" r="4.5" fill="#FFFFFF" stroke="#0A9C8C" stroke-width="1.6"/>
-<text class="f tag" x="354" y="266" fill="#0A9C8C">CORE:DEV-PROVE</text>
+<text class="f tag" x="354" y="266" fill="#0A9C8C">ESTACK:DEV-PROVE</text>
 <text class="f h" x="336" y="296" >Proof, not claims</text>
 <rect x="336" y="316" width="96" height="52" rx="10" fill="#F6F9FC" stroke="#E5484D" stroke-width="1.2"/>
 <text class="f" x="350" y="340" font-size="15" font-weight="700" fill="#E5484D">Before</text>
@@ -123,7 +123,7 @@
 <text class="f tag" x="58" y="482" fill="#635BFF">EVERY CODE CHANGE</text>
 <text class="f h" x="40" y="512" >The main line</text>
 <text class="m s" x="1160" y="488" text-anchor="end" font-size="13">Broken? estack:incident  ·  Infra? estack:change  ·  Risky diff? estack:blast-radius</text>
-<text class="f s" x="1160" y="512" text-anchor="end">Each station is a skill the agent loads.</text>
+<text class="f s" x="1160" y="512" text-anchor="end">Each station is a skill the agent loads. Big task? Type /estack:estack-mode.</text>
 <path id="cl" d="M110,560 L1090,560" fill="none" stroke="url(#gLine)" stroke-width="2" stroke-linecap="round"/>
 <path class="pulse" d="M110,560 L1090,560" pathLength="100" stroke="url(#gLine)" stroke-dasharray="8 120" stroke-dashoffset="8" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="8;-100" dur="12s" begin="0s" repeatCount="indefinite"/></path>
 <circle cx="110" cy="560" r="8" fill="#FFFFFF" stroke="#A960EE" stroke-width="2">
