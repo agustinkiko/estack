@@ -1,7 +1,7 @@
 # Decisions
 
 <!-- Read on demand, never at session start. Entry rules and format:
-     estack `core:decisions`. Five lines per entry at most. -->
+     estack `estack:decisions`. Five lines per entry at most. -->
 
 ## Where things stand
 
