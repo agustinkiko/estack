@@ -3,6 +3,6 @@
   "owner": { "name": "agustinkiko" },
   "metadata": { "description": "Shared agent rules and skills for my work repos." },
   "plugins": [
-    { "name": "core", "source": "./plugins/core" }
+    { "name": "estack", "source": "./" }
   ]
 }

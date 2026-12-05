@@ -5,11 +5,11 @@
      Agents load this file every session, so keep it short. Move long
      sections, such as deploy commands, into files it links, and say when
      to read each one. Past decisions go in the decisions file from
-     estack `core:decisions`. -->
+     estack `estack:decisions`. -->
 
 ## Repo settings
 
-Settings and defaults are in estack `plugins/core/rules.md`. Add a row
+Settings and defaults are in estack `rules.md`. Add a row
 only to change a default.
 
 | Setting | Value |
@@ -18,7 +18,7 @@ only to change a default.
 
 ## Deploy targets
 
-Platform must match a file in estack `plugins/core/skills/deploy/platforms/`.
+Platform must match a file in estack `skills/deploy/platforms/`.
 Rows go in release order. The last row is production.
 
 | Env | Platform | Target | Branch | URL | Health path |
@@ -69,7 +69,7 @@ One section per row above. The exact commands for this repo. estack's
 
 ## Auto-merge
 
-Change types the agent may merge without asking. `core:dev-ship` lists
+Change types the agent may merge without asking. `estack:dev-ship` lists
 the other conditions. No section means you review every PR. A row is
 your yes in advance, including to any deploy that the merge starts.
 

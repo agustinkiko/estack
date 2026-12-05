@@ -1,6 +1,6 @@
 # Notice
 
-The `principle-*` skills in `plugins/core/skills/`, `core:write-plain`, `core:tdd`, `core:blast-radius`, `core:technical-writing`, `core:typescript-best-practices`, and `core:decisions` (from pstack's `show-me-your-work` and `why`, including `scripts/log.sh`) are adapted from pstack by Poteto (https://github.com/cursor/plugins/tree/main/pstack, mirrored at https://github.com/backnotprop/pstack). They are shortened and rewritten for estack. `core:python-best-practices` is new, modeled on pstack's `typescript-best-practices`. pstack is under the MIT License, copied below.
+The `principle-*` skills in `skills/`, `estack:unslop`, `estack:tdd`, `estack:blast-radius`, `estack:technical-writing`, `estack:typescript-best-practices`, `estack:decisions` (from pstack's `show-me-your-work` and `why`, including `scripts/log.sh`), `estack:estack-mode` and its playbooks (from `poteto-mode`), `worker.md`, `estack:arena`, `estack:catchup` (from `ketchup`), `estack:create-verification-skill` (with `maintain-verification-skill` folded in), `estack:setup-estack` (from `setup-pstack`), and the `comment-sicko` agent are adapted from pstack by Poteto (https://github.com/cursor/plugins/tree/main/pstack, mirrored at https://github.com/backnotprop/pstack). They are shortened and rewritten for estack. `estack:python-best-practices` is new, modeled on pstack's `typescript-best-practices`. pstack is under the MIT License, copied below.
 
 ---
 

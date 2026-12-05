@@ -18,7 +18,7 @@ new_settings="$(cat <<EOF
     "estack": { "source": { "source": "github", "repo": "agustinkiko/estack" } }
   },
   "enabledPlugins": {
-    "core@estack": true
+    "estack@estack": true
   }
 }
 EOF
@@ -26,7 +26,7 @@ EOF
 
 if [ -f "$settings" ]; then
   command -v jq >/dev/null || { echo "$settings exists and jq is not installed. Merge by hand." >&2; exit 1; }
-  jq -s '.[0] * .[1] | del(.enabledPlugins["personal@estack", "work@estack"])' "$settings" <(echo "$new_settings") > "$settings.tmp"
+  jq -s '.[0] * .[1] | del(.enabledPlugins["core@estack", "personal@estack", "work@estack"])' "$settings" <(echo "$new_settings") > "$settings.tmp"
   mv "$settings.tmp" "$settings"
   echo "merged   $settings"
 else

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Set up estack in Codex.
 # Usage: scripts/codex-setup.sh
-# Installs the core plugin from the estack marketplace, then
-# copies core's rules.md into Codex's global AGENTS.md between markers.
+# Installs the estack plugin from the estack marketplace, then
+# copies its rules.md into Codex's global AGENTS.md between markers.
 # Run it again after estack changes. Set ESTACK_SOURCE to use a local clone.
 set -euo pipefail
 
@@ -15,14 +15,14 @@ run() { "$@" 2>&1 | grep -v '^WARNING:' || true; }
 run codex plugin marketplace add "$source"
 [ -d "$source" ] || run codex plugin marketplace upgrade estack
 
-out="$(run codex plugin add core@estack)"
+out="$(run codex plugin add estack@estack)"
 echo "$out"
-core_root="$(echo "$out" | sed -n 's/^Installed plugin root: //p' | tail -1)"
+plugin_root="$(echo "$out" | sed -n 's/^Installed plugin root: //p' | tail -1)"
 
-rules="$core_root/rules.md"
-[ -f "$rules" ] || { echo "could not find rules.md under '$core_root'" >&2; exit 1; }
+rules="$plugin_root/rules.md"
+[ -f "$rules" ] || { echo "could not find rules.md under '$plugin_root'" >&2; exit 1; }
 
-start="<!-- estack:start. Generated from estack plugins/core/rules.md by scripts/codex-setup.sh. Do not edit. Rerun the script. -->"
+start="<!-- estack:start. Generated from estack rules.md by scripts/codex-setup.sh. Do not edit. Rerun the script. -->"
 end="<!-- estack:end -->"
 agents="$codex_home/AGENTS.md"
 mkdir -p "$codex_home"
