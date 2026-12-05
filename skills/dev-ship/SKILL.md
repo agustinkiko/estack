@@ -9,8 +9,9 @@ description: Use when a code change is done and proven and the task calls for a 
 `<decisions file>` come from the repo settings in estack `rules.md`.
 
 1. **Self-review** `git diff origin/<base branch>...HEAD`. Remove debug code, dead
-   code, secrets, and files outside the task. Check every comment against
-   `estack:principle-why-only-comments`. Rerun the checks. If the diff
+   code, secrets, and files outside the task. Run the
+   `estack:comment-sicko` agent on the diff, then reshape each symbol it
+   flags `MUST KILL` (`estack:principle-why-only-comments`). Rerun the checks. If the diff
    changes shared code or a contract (API, schema, wire format, env var,
    config key, flag), or deletes a symbol, run `estack:blast-radius`. If
    the change settles a choice that meets the bar in `estack:decisions`, add or

@@ -1,9 +1,9 @@
 ---
-name: write-plain
-description: Use on any text a person will read before it is sent or committed - commit messages, PR bodies, docs, comments, posts, emails, replies. Makes it short, plain, and specific. Only edit text you wrote or changed.
+name: unslop
+description: Use on any text a person will read before it is sent or committed - commit messages, PR bodies, docs, comments, posts, emails, replies. Cuts AI tells and makes it short, plain, and specific. Only edit text you wrote or changed.
 ---
 
-# Write plain
+# Unslop
 
 ## Check each sentence
 
@@ -24,6 +24,20 @@ description: Use on any text a person will read before it is sent or committed -
 - Chatbot lines: "I hope this helps", "Great question", "Certainly!".
 - Em dashes. Use a period or comma.
 - Bold on every other word. Emojis in headings. Title Case Headings.
+- Abstract metaphor nouns: journey, ecosystem, north star, guardrails.
+  Name the real thing.
+- Vague sources: "experts say", "many believe", "studies show". Name the
+  source or cut the claim.
+- Generic endings: "In short, X matters." End on the last real fact.
+- Forced groups of three, and false ranges ("from setup to scale").
+  List what is really there.
+- A bold label that repeats its line: "**Speed:** it is fast."
+
+## Don't over-compress
+
+Short is good. Notes are not. Keep articles and verbs. Write arrows and
+symbols out as words: "calls", not "→". A reader must not have to decode
+the sentence.
 
 ## Last check
 

@@ -71,7 +71,7 @@ by mistake? If yes, log it.
 ### What stays out
 
 - A rule that a lint, type, schema, or test can enforce. Enforce it
-  there instead, with `estack:principle-encode-lessons-in-structure`.
+  there instead, with `estack:principle-turn-lessons-into-checks`.
 - Facts that the code, the lock file, or the dependency list already
   show.
 - Routine fixes.

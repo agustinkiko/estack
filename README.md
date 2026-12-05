@@ -9,6 +9,8 @@ every work repo.
 
 - **Same start every session.** A hook loads `rules.md`, so
   the agent knows when to ask, what is unsafe, and how to report.
+- **Helpers get the rules too.** A second hook gives every helper agent
+  `rules.md` plus `worker.md`, the short list of what changes for helpers.
 - **Facts, not guesses.** Each repo's `AGENTS.md` names its deploy
   targets and checks. If a fact is missing, the agent asks.
 - **One route for every change.** `estack:dev-start`, `estack:dev-prove`,
@@ -16,6 +18,9 @@ every work repo.
 - **Less slop.** The `principle-*` skills shape code while it is written.
 - **Better every lap.** A lesson goes into one home in estack. Every repo
   gets it in its next session.
+- **Playbooks when you want them.** Type `/estack-mode` for a playbook
+  per task, helper agents for the bulk work, and `estack:arena` for open
+  design questions. Normal sessions stay light.
 - **Decisions that stick.** `estack:decisions` keeps a local trail for long
   runs and a short `DECISIONS.md` of the choices a future agent must not
   undo. Agents read it only when they need it.
@@ -23,11 +28,15 @@ every work repo.
 ## How it fits together
 
 ```
-estack (this repo)
-└── core       rules + skills every repo uses
+estack (this repo, one plugin)
+├── rules.md     rules every session loads
+├── worker.md    extra rules for helper agents
+├── hooks/       loads both
+├── skills/      every skill
+└── agents/      helper agents, such as comment-sicko
 
 each repo
-├── .claude/settings.json   turns on core
+├── .claude/settings.json   turns on estack
 ├── AGENTS.md               facts only: repo settings, deploy targets, checks, process
 └── DECISIONS.md            past decisions and why, read on demand
 ```
@@ -43,13 +52,15 @@ a fork.
 
 ## Skills
 
-| Plugin | Skills |
+| Group | Skills |
 |---|---|
-| core | `dev-start`, `dev-prove`, `dev-ship`, `deploy`, `change`, `incident`, `decisions`, `tdd`, `blast-radius`, `technical-writing`, `write-plain` |
-| core languages | `typescript-best-practices`, `python-best-practices` |
-| core principles | `principle-smallest-diff`, `principle-subtract-before-you-add`, `principle-model-the-domain`, `principle-type-system-discipline`, `principle-minimize-reader-load`, `principle-boundary-discipline`, `principle-why-only-comments`, `principle-test-behavior`, `principle-prove-it-works`, `principle-explain-the-number`, `principle-fix-root-causes`, `principle-idempotent-operations`, `principle-sequence-verifiable-units`, `principle-migrate-callers-then-delete-legacy-apis`, `principle-exhaust-the-design-space`, `principle-encode-lessons-in-structure` |
+| Workflow | `dev-start`, `dev-prove`, `dev-ship`, `deploy`, `change`, `incident`, `decisions`, `tdd`, `blast-radius`, `technical-writing`, `unslop` |
+| Mode and tools | `estack-mode`, `arena`, `catchup`, `create-verification-skill`, `setup-estack` |
+| Languages | `typescript-best-practices`, `python-best-practices` |
+| Principles | `principle-smallest-diff`, `principle-subtract-before-you-add`, `principle-model-the-domain`, `principle-type-system-discipline`, `principle-minimize-reader-load`, `principle-boundary-discipline`, `principle-why-only-comments`, `principle-test-behavior`, `principle-prove-it-works`, `principle-explain-the-number`, `principle-fix-root-causes`, `principle-safe-to-rerun`, `principle-sequence-verifiable-units`, `principle-migrate-callers-then-delete-legacy-apis`, `principle-exhaust-the-design-space`, `principle-turn-lessons-into-checks` |
+| Agents | `comment-sicko` |
 
-Call a skill as `plugin:skill`, for example `estack:deploy`. The agent also
+Call a skill as `estack:<skill>`, for example `estack:deploy`. The agent also
 picks skills on its own: each description says when to use it, and the
 Workflow table in `rules.md` routes every skill that is not
 a principle. `scripts/check.sh` fails if a skill has no route.
@@ -62,6 +73,14 @@ written. To steer the agent, name one: "apply subtract before you add".
 They are adapted from [pstack](https://github.com/backnotprop/pstack).
 See `NOTICE.md`.
 
+`estack:estack-mode` is opt-in. It matches each task to a playbook in
+`skills/estack-mode/playbooks/` (bug fix, feature, refactor,
+investigation, session pickup, pause safely), sends bulk work to helper
+agents on `<helper model>`, and keeps the main agent on planning, review,
+and proof. `estack:arena` races the same task on each model in
+`<arena runners>` and grafts the best parts together. `estack:setup-estack`
+sets these models per repo.
+
 `estack:deploy` is one procedure for every platform. The process for each
 platform lives in `skills/deploy/platforms/`. The commands,
 hosts, and paths live in each repo's `AGENTS.md`. Platforms: `compose-ssh` (home lab),
@@ -70,7 +89,8 @@ Add more with `_template.md`.
 
 ## Connect a repo
 
-From a clone of estack:
+In Claude Code, open the repo and type `/setup-estack`. It connects the
+repo and walks you through its settings. Or, from a clone of estack:
 
 ```bash
 scripts/init-repo.sh ~/code/some-repo
@@ -107,4 +127,13 @@ Inside Claude Code:
 
 ## Change estack
 
-Read `AGENTS.md` first. Run `scripts/check.sh` before you push.
+Read `AGENTS.md` first. Run `scripts/check.sh` before you push. It also
+fails when the README misses a skill, a link is broken, or plugin files
+changed without a version bump.
+
+Upgrading from 0.7: the plugin is now `estack@estack`, not `core@estack`.
+Rerun `scripts/init-repo.sh` on each connected repo. Skill names change
+from `core:` to `estack:`. Three skills have new names:
+`write-plain` is `unslop`, `principle-idempotent-operations` is
+`principle-safe-to-rerun`, and `principle-encode-lessons-in-structure` is
+`principle-turn-lessons-into-checks`.

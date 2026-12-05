@@ -1,7 +1,8 @@
 # estack rules
 
-These rules load at the start of every session. They are the only copy.
-Skills and repo files add to them and never repeat them.
+These rules load at the start of every session, and in every helper
+agent with `worker.md`. They are the only copy. Skills and repo files
+add to them and never repeat them.
 
 ## Where facts live
 
@@ -25,9 +26,12 @@ never the default values.
 | `<worktree folder>` | `../worktrees/<task>` |
 | `<proof folder>` | `.artifacts/<task>` |
 | `<docs home>` | the repo's `docs/` folder |
-| `<writing skill>` | `estack:write-plain` |
+| `<writing skill>` | `estack:unslop` |
 | `<verify skill>` | none |
 | `<decisions file>` | `DECISIONS.md` |
+| `<helper model>` | `inherit` (the main session's model) |
+| `<arena runners>` | `fable, opus, sonnet` |
+| `<arena judge>` | `opus` |
 
 ## Start of every task
 
@@ -52,6 +56,11 @@ Questions, reviews, and research need no branch, commit, or PR.
 | Something is broken | `estack:incident` |
 | Infrastructure or pipeline change | `estack:change` |
 | Long run, a choice worth keeping, or a "why" question | `estack:decisions` |
+| The user types /estack-mode or asks for estack mode | `estack:estack-mode` |
+| Several valid shapes, or the user asks for an arena | `estack:arena` |
+| The user asks to catch up, or a long run ends | `estack:catchup` |
+| No scripted way to start and drive the app for proof | `estack:create-verification-skill` |
+| Connect a repo, or change its estack settings | `estack:setup-estack` |
 | Any text a person reads | `<writing skill>` |
 
 ## Principles

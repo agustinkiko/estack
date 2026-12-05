@@ -19,3 +19,5 @@ description: Apply when debugging or fixing a bug. Reproduce it, trace it to the
 - Fix every place with the same fault, not only this one.
 - Ship only what the evidence supports. Revert changes made for a theory
   the evidence ruled out.
+- After a deep dig, propose the cheap always-on signal (a log line, a
+  metric, an assertion) that would have shown the cause at first look.
