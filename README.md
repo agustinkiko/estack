@@ -3,6 +3,9 @@
 My agent stack for Claude Code: one set of rules and skills, reused by
 every work repo.
 
+New here? Read the [guide](docs/guide.md): what to type, and what the
+agent does.
+
 ![estack at a glance: what feeds each agent session, the route every code change takes, and how lessons flow back](docs/estack.svg)
 
 ## How it helps coding agents
@@ -18,7 +21,7 @@ every work repo.
 - **Less slop.** The `principle-*` skills shape code while it is written.
 - **Better every lap.** A lesson goes into one home in estack. Every repo
   gets it in its next session.
-- **Playbooks when you want them.** Type `/estack-mode` for a playbook
+- **Playbooks when you want them.** Type `/estack:estack-mode` for a playbook
   per task, helper agents for the bulk work, and `estack:arena` for open
   design questions. Normal sessions stay light.
 - **Decisions that stick.** `estack:decisions` keeps a local trail for long
@@ -92,7 +95,7 @@ Add more with `_template.md`.
 
 ## Connect a repo
 
-In Claude Code, open the repo and type `/setup-estack`. It connects the
+In Claude Code, open the repo and type `/estack:setup-estack`. It connects the
 repo and walks you through its settings. Or, from a clone of estack:
 
 ```bash
