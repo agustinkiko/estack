@@ -9,9 +9,10 @@ description: Use when a code change is done and proven and the task calls for a 
 `<decisions file>` come from the repo settings in estack `rules.md`.
 
 1. **Self-review** `git diff origin/<base branch>...HEAD`. Remove debug code, dead
-   code, secrets, and files outside the task. Run the
-   `estack:comment-sicko` agent on the diff, then reshape each symbol it
-   flags `MUST KILL` (`estack:principle-why-only-comments`). Rerun the checks. If the diff
+   code, secrets, and files outside the task. Run
+   `scripts/new-comments.sh origin/<base branch>` from
+   `estack:principle-why-only-comments`, and delete, fix, or justify each
+   line it lists by that principle. Rerun the checks. If the diff
    changes shared code or a contract (API, schema, wire format, env var,
    config key, flag), or deletes a symbol, run `estack:blast-radius`. If
    the change settles a choice that meets the bar in `estack:decisions`, add or
@@ -63,8 +64,9 @@ description: Use when a code change is done and proven and the task calls for a 
 6. **Fresh review.** Start a new agent with no chat history. Give it only
    the PR diff, the task goal, and the repo's `AGENTS.md`. Ask it for
    bugs and broken rules from `estack:principle-*` and the language skill
-   (`estack:typescript-best-practices`, `estack:python-best-practices`), each
-   with a file and line.
+   (`estack:typescript-best-practices`, `estack:python-best-practices`),
+   including any new comment that fails
+   `estack:principle-why-only-comments`, each with a file and line.
    Check each finding yourself. Fix the valid ones, push, and list what
    it found in the PR. Skip this step if your tool cannot start an agent,
    and say so in the report.
