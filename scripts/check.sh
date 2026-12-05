@@ -33,7 +33,7 @@ for f in agents/*.md; do
 done
 
 # 3. Every estack:name reference points to a real skill or agent.
-refs="$(grep -rhoE '`estack:[a-z-]+`' rules.md worker.md skills agents templates README.md AGENTS.md | tr -d '`' | sort -u)"
+refs="$(grep -rshoE '`estack:[a-z-]+`' rules.md worker.md skills agents templates README.md AGENTS.md | tr -d '`' | sort -u)"
 for ref in $refs; do
   [ -f "skills/${ref#*:}/SKILL.md" ] || [ -f "agents/${ref#*:}.md" ] || err "unknown reference: $ref"
 done
@@ -41,7 +41,7 @@ done
 # 4. DRY: rule lines from rules.md must not be copied into other files.
 while IFS= read -r line; do
   case "$line" in "- "*) ;; *) continue ;; esac
-  hits="$(grep -rlF --include="*.md" -- "$line" worker.md skills agents templates)"
+  hits="$(grep -rslF --include="*.md" -- "$line" worker.md skills agents templates)"
   [ -z "$hits" ] || err "rule repeated outside rules.md: '$line' in $hits"
 done < rules.md
 
@@ -60,7 +60,7 @@ done
 
 # 6. Skills use repo settings, not the defaults from rules.md.
 for value in 'origin/main' 'agent/<task>' '../worktrees/' '.artifacts/' 'incidents/' 'DECISIONS.md'; do
-  hits="$(grep -rlF --include="*.md" -- "$value" worker.md skills agents templates)"
+  hits="$(grep -rslF --include="*.md" -- "$value" worker.md skills agents templates)"
   [ -z "$hits" ] || err "default '$value' hard-coded in $hits. Use the repo setting from rules.md."
 done
 

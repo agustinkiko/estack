@@ -40,7 +40,6 @@ plain estack workflow and say so.
 
 - The work has more than one valid shape (an API, an error model, a
   module split): `estack:arena`.
-- Before review: run the `estack:comment-sicko` agent on the diff.
 - End of a long or unattended run: `estack:catchup`.
 
 ## Candor

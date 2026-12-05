@@ -9,7 +9,7 @@ one home.
 |---|---|
 | Rules for every session | `rules.md` (loaded by `hooks/hooks.json`) |
 | Extra rules for helper agents | `worker.md` (added to `rules.md` for each helper by `hooks/subagent-start.sh`) |
-| Helper agents | one file each in `agents/` |
+| Helper agents, if one is ever needed | one file each in `agents/`. See "When to add a helper agent". |
 | Playbooks for estack-mode | `skills/estack-mode/playbooks/` |
 | Codex copy of the rules | generated into `~/.codex/AGENTS.md` by `scripts/codex-setup.sh`. Never edit it. |
 | How to do a task | one skill in `skills/<name>/SKILL.md` |
@@ -39,6 +39,25 @@ one home.
 - This repo is public. No company names, hostnames, IPs, account IDs, or
   secrets. Those go in each repo's own `AGENTS.md`.
 - Bump `version` in `.claude-plugin/plugin.json` when you change what the plugin ships.
+
+## When to add a helper agent
+
+A file in `agents/` defines a helper with its own prompt, its own tool
+limits, and a fresh context. Claude Code calls it as `estack:<name>`.
+estack has none today. Add one only when all of these hold:
+
+- The job runs often with the same instructions.
+- It needs fresh eyes, such as a reviewer that did not write the code.
+- It needs fewer tools than the main agent, such as read-only.
+
+Otherwise use the right home instead:
+
+| What it is | Home |
+|---|---|
+| A rule for every session | `rules.md` |
+| A rule for every helper | `worker.md` |
+| Steps the main agent follows | a skill in `skills/` |
+| A one-off helper | an Agent call with a brief, from a skill or playbook |
 
 ## Checks
 

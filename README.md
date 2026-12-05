@@ -35,8 +35,7 @@ estack (this repo, one plugin)
 ├── rules.md     rules every session loads
 ├── worker.md    extra rules for helper agents
 ├── hooks/       loads both
-├── skills/      every skill
-└── agents/      helper agents, such as comment-sicko
+└── skills/      every skill
 
 each repo
 ├── .claude/settings.json   turns on estack
@@ -64,7 +63,6 @@ a fork.
 | Principles: while you code | `principle-check-data-at-the-edge`, `principle-let-types-catch-bugs`, `principle-easy-to-follow`, `principle-why-only-comments`, `principle-safe-to-rerun` |
 | Principles: tests and proof | `principle-test-behavior`, `principle-prove-it-works`, `principle-small-checked-steps`, `principle-question-every-number` |
 | Principles: debugging and lessons | `principle-fix-root-causes`, `principle-turn-lessons-into-checks` |
-| Agents | `comment-sicko` |
 
 Call a skill as `estack:<skill>`, for example `estack:deploy`. The agent also
 picks skills on its own: each description says when to use it, and the
