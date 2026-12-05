@@ -1,6 +1,6 @@
 ---
 name: dev-start
-description: Use before editing any repository for a feature, fix, or docs change. Creates an isolated git worktree and branch from the repo's base branch. Skip for read-only questions and reviews.
+description: Use before editing any repository for a feature, fix, or docs change. Creates an isolated git worktree and branch from the repo's base branch, then reads the principles that fit. Skip for read-only questions and reviews.
 ---
 
 # Dev start
@@ -33,6 +33,9 @@ repo settings in estack `rules.md`.
 
    The last line must print `<branch name>`.
 7. Install dependencies in the worktree only if the checks need them.
+8. Before you write code, read each `estack:principle-*` skill whose
+   description fits the task. Write their names in the todo list. Skip
+   this for docs-only changes.
 
 ## Remember
 
