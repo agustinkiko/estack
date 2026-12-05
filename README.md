@@ -65,7 +65,7 @@ See `NOTICE.md`.
 `core:deploy` is one procedure for every platform. The process for each
 platform lives in `plugins/core/skills/deploy/platforms/`. The commands,
 hosts, and paths live in each repo's `AGENTS.md`. Platforms: `compose-ssh` (home lab),
-`compose-release-ssh` (one folder per release), `railway`, `vercel`.
+`compose-release-ssh` (one folder per release), `k3s-flux` (Kubernetes with Flux image automation), `railway`, `vercel`.
 Add more with `_template.md`.
 
 ## Connect a repo
