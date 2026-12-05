@@ -20,7 +20,7 @@ Make the bug fail in a test before you change the code.
    (`estack:principle-test-behavior`).
 4. **Run it before the fix.** It must fail, and for the reason you
    expect. It passes, or fails for another reason? Fix the test first.
-5. **Commit the test**, as `estack:principle-sequence-verifiable-units`
+5. **Commit the test**, as `estack:principle-small-checked-steps`
    says. Then make the smallest code change that makes it pass.
 6. **Rerun** the test and the tests near it.
 

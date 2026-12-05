@@ -20,7 +20,7 @@ description: Use when a code change is done and proven and the task calls for a 
 2. **Shape the commits.** Rebase onto `origin/<base branch>` into small, ordered
    commits:
    - Each commit passes the checks on its own, and the order proves the
-     work (`estack:principle-sequence-verifiable-units`).
+     work (`estack:principle-small-checked-steps`).
    - A fix-up goes into the commit it belongs to:
 
      ```bash

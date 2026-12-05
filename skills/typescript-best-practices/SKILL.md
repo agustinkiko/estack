@@ -6,7 +6,7 @@ paths: ["**/*.ts", "**/*.tsx"]
 
 # TypeScript best practices
 
-Apply `estack:principle-type-system-discipline` first. This skill is the
+Apply `estack:principle-let-types-catch-bugs` first. This skill is the
 TypeScript syntax for it. Examples for each rule are in
 `references/patterns.md`.
 

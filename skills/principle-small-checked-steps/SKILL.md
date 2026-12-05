@@ -1,9 +1,9 @@
 ---
-name: principle-sequence-verifiable-units
+name: principle-small-checked-steps
 description: Apply to multi-step work (sweeps, migrations, runs of similar edits) and when stacking commits or PRs. Split the work into small units that each end in a state you can check, check each one before the next, and order the commits so they prove the work.
 ---
 
-# Sequence verifiable units
+# Small checked steps
 
 - Split multi-step work into small units. Each unit ends in a state you
   can check.

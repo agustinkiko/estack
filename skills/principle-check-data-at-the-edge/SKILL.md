@@ -1,9 +1,9 @@
 ---
-name: principle-boundary-discipline
+name: principle-check-data-at-the-edge
 description: Apply when wiring input handling, validation, error handling, or a framework or API adapter. Check data where it enters the system, then trust it inside.
 ---
 
-# Boundary discipline
+# Check data at the edge
 
 - Parse outside data where it enters: requests, env vars, files, API
   responses, user input. Turn it into a typed shape there.

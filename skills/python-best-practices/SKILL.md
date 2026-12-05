@@ -6,7 +6,7 @@ paths: ["**/*.py", "**/*.pyi"]
 
 # Python best practices
 
-Apply `estack:principle-type-system-discipline` first. This skill is the
+Apply `estack:principle-let-types-catch-bugs` first. This skill is the
 Python syntax for it. Examples for each rule are in
 `references/patterns.md`.
 

@@ -7,7 +7,7 @@ description: Apply whenever you write or keep a code comment, including in tests
 
 - Delete comments that restate the code, narrate steps
   (`// Step 1: load users`), or describe a change (`// fixed bug`).
-- Keep only these:
+- Keep only these (the keep-list):
   - license or legal headers
   - doc comments that define a public API
   - issue or RFC links for a limit the code cannot express

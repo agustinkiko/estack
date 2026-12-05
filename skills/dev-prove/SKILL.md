@@ -13,7 +13,7 @@ counts as proof is in `estack:principle-prove-it-works`.
 | Bug fix | Failing test or error before, passing after (`estack:tdd`) |
 | UI | Screenshots before and after, same viewport |
 | API or CLI | Command and output, before and after |
-| Performance | Numbers before and after, same machine (`estack:principle-explain-the-number`) |
+| Performance | Numbers before and after, same machine (`estack:principle-question-every-number`) |
 
 `<proof folder>` and `<verify skill>` come from the repo settings in
 estack `rules.md`. Git must ignore `<proof folder>`. If

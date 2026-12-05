@@ -163,7 +163,7 @@ except PaymentDeclined as exc:
     raise
 ```
 
-Catch only what this layer can act on (`estack:principle-boundary-discipline`).
+Catch only what this layer can act on (`estack:principle-check-data-at-the-edge`).
 
 ## Tests
 

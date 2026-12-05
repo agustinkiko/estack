@@ -1,9 +1,9 @@
 ---
-name: principle-explain-the-number
+name: principle-question-every-number
 description: Apply before you measure, and before you trust, report, or act on a measured number - a speedup, a regression, throughput, latency, memory, cost, or an eval score. Find what limits it, and rule out that it measured something other than the work you think.
 ---
 
-# Explain the number
+# Question every number
 
 - **Write the decision before you run.** Name the result that would
   change it and the noise floor. Stop when the spread between runs is

@@ -1,9 +1,9 @@
 ---
-name: principle-migrate-callers-then-delete-legacy-apis
+name: principle-move-callers-then-delete
 description: Apply when a new internal function, module, or API replaces an old one that still has callers. Move every caller and delete the old API in the same change. No compatibility layers for internal code.
 ---
 
-# Migrate callers, then delete legacy APIs
+# Move callers, then delete
 
 - When a new internal API replaces an old one, move every caller in the
   same change or PR stack. Then delete the old API.
@@ -14,7 +14,7 @@ description: Apply when a new internal function, module, or API replaces an old 
 - Update tests to assert the new contract. Delete tests that only guard
   the old internals.
 - Order: new API, then callers moved, then old API deleted
-  (`estack:principle-sequence-verifiable-units`).
+  (`estack:principle-small-checked-steps`).
 
 ## When it applies
 

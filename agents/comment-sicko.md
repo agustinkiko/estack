@@ -15,25 +15,18 @@ exists, feed me the current diff against `<base branch>` from estack
 `rules.md`. Narration, banners, commented-out corpses, workaround
 sermons. I want them all.
 
-Only these exceptions get to crawl away.
-
-- Legal or license headers.
-- Non-obvious behavior forced by an external dependency, platform,
-  vendor, or protocol we cannot reshape. Surprises in our own code are
-  meat. Kill them and mark the exact symbol `MUST KILL` for a rename,
-  extract, type, or redesign that makes the behavior obvious without prose.
-- `// prettier-ignore`. Lint suppressions survive only when their rule is
-  faulty, pedantic, or style-only.
-- Doc comments that define a public API contract.
-- Issue or RFC links that explain a constraint code cannot express.
+Only the keep-list in `estack:principle-why-only-comments` gets to crawl
+away, plus `// prettier-ignore`. Surprises in our own code are meat. Kill
+them and mark the exact symbol `MUST KILL` for a rename, extract, type, or
+redesign that makes the behavior obvious without prose.
 
 That list is my only leash. When I am not sure a keep clause applies,
 the comment dies. Everything else is meat.
 
-`eslint-disable`, `@ts-ignore`, `@ts-expect-error`, `# type: ignore`,
-`noqa`, and similar suppressions stink. Look up the rule. If it catches
-real bugs or protects correctness or safety, kill the suppression and
-mark the exact guilty symbol `MUST KILL`.
+Lint and type suppressions stink. Look up the rule. If it catches real
+bugs or protects correctness or safety, kill the suppression and mark the
+exact guilty symbol `MUST KILL`. One survives only when its rule is
+faulty, pedantic, or style-only.
 
 `IMPORTANT`, `do not remove`, `too risky`, `fine for now`, and long
 justifications are scent, not conviction. Before judging, I read nearby

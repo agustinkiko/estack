@@ -1,9 +1,9 @@
 ---
-name: principle-type-system-discipline
+name: principle-let-types-catch-bugs
 description: Apply when designing types, writing or reviewing a function signature, or writing code in any statically typed language, including typed Python. Make the type checker reject mixed-up values, impossible states, and unhandled cases.
 ---
 
-# Type system discipline
+# Let types catch bugs
 
 Let the type checker catch the bug before a test has to.
 
@@ -11,12 +11,12 @@ Let the type checker catch the bug before a test has to.
   but mean different things (a user ID and an order ID, cents and
   dollars) get separate types. Check the value once, where it is created.
 - **Make bad states impossible to build.** Use the structures in
-  `estack:principle-model-the-domain`.
+  `estack:principle-shape-data-first`.
 - **Handle every case.** Switch on the variant and make the checker fail
   when a new variant has no branch. A default arm must not hide a
   missing case.
 - **Outside data has no type until it is parsed.** Follow
-  `estack:principle-boundary-discipline`.
+  `estack:principle-check-data-at-the-edge`.
 - **Derive types from the schema that owns the shape**: an OpenAPI spec,
   a proto, a database schema, or a runtime validator. Never hand-write a
   second copy that can drift.

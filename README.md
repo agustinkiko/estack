@@ -57,7 +57,10 @@ a fork.
 | Workflow | `dev-start`, `dev-prove`, `dev-ship`, `deploy`, `change`, `incident`, `decisions`, `tdd`, `blast-radius`, `technical-writing`, `unslop` |
 | Mode and tools | `estack-mode`, `arena`, `catchup`, `create-verification-skill`, `setup-estack` |
 | Languages | `typescript-best-practices`, `python-best-practices` |
-| Principles | `principle-smallest-diff`, `principle-subtract-before-you-add`, `principle-model-the-domain`, `principle-type-system-discipline`, `principle-minimize-reader-load`, `principle-boundary-discipline`, `principle-why-only-comments`, `principle-test-behavior`, `principle-prove-it-works`, `principle-explain-the-number`, `principle-fix-root-causes`, `principle-safe-to-rerun`, `principle-sequence-verifiable-units`, `principle-migrate-callers-then-delete-legacy-apis`, `principle-exhaust-the-design-space`, `principle-turn-lessons-into-checks` |
+| Principles: before you code | `principle-compare-options-first`, `principle-shape-data-first`, `principle-smallest-diff`, `principle-move-callers-then-delete` |
+| Principles: while you code | `principle-check-data-at-the-edge`, `principle-let-types-catch-bugs`, `principle-easy-to-follow`, `principle-why-only-comments`, `principle-safe-to-rerun` |
+| Principles: tests and proof | `principle-test-behavior`, `principle-prove-it-works`, `principle-small-checked-steps`, `principle-question-every-number` |
+| Principles: debugging and lessons | `principle-fix-root-causes`, `principle-turn-lessons-into-checks` |
 | Agents | `comment-sicko` |
 
 Call a skill as `estack:<skill>`, for example `estack:deploy`. The agent also
@@ -69,7 +72,7 @@ The language skills load on their own when the agent touches a `.ts`,
 `.tsx`, `.py`, or `.pyi` file.
 
 The principle skills are code rules that cut AI slop while code is
-written. To steer the agent, name one: "apply subtract before you add".
+written. To steer the agent, name one: "apply smallest diff".
 They are adapted from [pstack](https://github.com/backnotprop/pstack).
 See `NOTICE.md`.
 
@@ -133,7 +136,19 @@ changed without a version bump.
 
 Upgrading from 0.7: the plugin is now `estack@estack`, not `core@estack`.
 Rerun `scripts/init-repo.sh` on each connected repo. Skill names change
-from `core:` to `estack:`. Three skills have new names:
-`write-plain` is `unslop`, `principle-idempotent-operations` is
-`principle-safe-to-rerun`, and `principle-encode-lessons-in-structure` is
-`principle-turn-lessons-into-checks`.
+from `core:` to `estack:`. Renamed skills:
+
+| Old | New |
+|---|---|
+| `write-plain` | `unslop` |
+| `principle-idempotent-operations` | `principle-safe-to-rerun` |
+| `principle-encode-lessons-in-structure` | `principle-turn-lessons-into-checks` |
+| `principle-boundary-discipline` | `principle-check-data-at-the-edge` |
+| `principle-model-the-domain` | `principle-shape-data-first` |
+| `principle-type-system-discipline` | `principle-let-types-catch-bugs` |
+| `principle-sequence-verifiable-units` | `principle-small-checked-steps` |
+| `principle-exhaust-the-design-space` | `principle-compare-options-first` |
+| `principle-minimize-reader-load` | `principle-easy-to-follow` |
+| `principle-explain-the-number` | `principle-question-every-number` |
+| `principle-migrate-callers-then-delete-legacy-apis` | `principle-move-callers-then-delete` |
+| `principle-subtract-before-you-add` | merged into `principle-smallest-diff` |

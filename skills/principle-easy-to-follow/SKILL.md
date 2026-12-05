@@ -1,9 +1,9 @@
 ---
-name: principle-minimize-reader-load
+name: principle-easy-to-follow
 description: Apply when shaping or reviewing code that is hard to follow. Cut the layers and hidden state a reader must keep in their head.
 ---
 
-# Minimize reader load
+# Easy to follow
 
 A reader pays for two things: layers to trace and state to hold.
 

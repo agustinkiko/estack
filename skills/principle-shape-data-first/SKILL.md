@@ -1,9 +1,9 @@
 ---
-name: principle-model-the-domain
+name: principle-shape-data-first
 description: Apply before writing logic that has states, many branches, or the same shape check in several files. Name the data shape first and let one structure hold the rules.
 ---
 
-# Model the domain
+# Shape data first
 
 Write the data shape down before you write logic. Then pick the structure
 that matches the domain:
