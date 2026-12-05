@@ -51,7 +51,7 @@ Questions, reviews, and research need no branch, commit, or PR.
 | TypeScript or Python code | `estack:typescript-best-practices` or `estack:python-best-practices` |
 | Bug fix with a cheap test path, or a request for TDD | `estack:tdd`, before the fix |
 | Shared code, a contract, a deletion, or "what could this break" | `estack:blast-radius`, before the PR |
-| A doc page: README, how-to, runbook, reference, RFC | `estack:technical-writing`, then `<writing skill>` |
+| A doc page: README, how-to, runbook, reference, RFC | `estack:technical-writing`, then `<writing skill>` (`estack:unslop` unless the repo sets another) |
 | Deploy or live config change | `estack:deploy` |
 | Something is broken | `estack:incident` |
 | Infrastructure or pipeline change | `estack:change` |
@@ -61,7 +61,7 @@ Questions, reviews, and research need no branch, commit, or PR.
 | The user asks to catch up, or a long run ends | `estack:catchup` |
 | No scripted way to start and drive the app for proof | `estack:create-verification-skill` |
 | Connect a repo, or change its estack settings | `estack:setup-estack` |
-| Any text a person reads | `<writing skill>` |
+| Any text a person reads | `<writing skill>` (`estack:unslop` unless the repo sets another) |
 
 ## Principles
 
