@@ -62,6 +62,7 @@ Questions, reviews, and research need no branch, commit, or PR.
 | The user types /estack-mode or asks for estack mode | `estack:estack-mode` |
 | Several valid shapes, or the user asks for an arena | `estack:arena` |
 | The user asks to catch up, or a long run ends | `estack:catchup` |
+| A brain dump, or the user asks you to play back what they said | `estack:in-your-own-words` |
 | No scripted way to start and drive the app for proof | `estack:create-verification-skill` |
 | Connect a repo, or change its estack settings | `estack:setup-estack` |
 | Any text a person reads | `<writing skill>` (`estack:unslop` unless the repo sets another) |
