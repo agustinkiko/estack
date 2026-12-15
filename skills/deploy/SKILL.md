@@ -1,6 +1,6 @@
 ---
 name: deploy
-description: Use when deploying a service or changing its live config (env vars, domains, scaling), to a dev server or production, on any platform - home lab, Railway, Vercel, and more. One procedure. The process comes from platforms/<platform>.md, and the targets and commands come from the repo's AGENTS.md.
+description: Use when deploying a service or changing its live config (env vars, domains, scaling), to a dev server or production, on any platform - home lab, Railway, Vercel, Kubernetes with Argo CD, a Terraform pipeline, and more. One procedure. The process comes from platforms/<platform>.md, and the targets and commands come from the repo's AGENTS.md.
 ---
 
 # Deploy
@@ -50,7 +50,8 @@ user, and add it to estack.
    curl -s -o /dev/null -w "%{http_code}\n" <url><health-path>
    ```
 
-   Expect `200`.
+   Expect `200`. If the row has no URL, as for infrastructure, run
+   **Status** again instead and check it against the platform file.
 3. Watch **Logs** for 5 minutes. Look for new errors.
 
 ## 5. If it fails

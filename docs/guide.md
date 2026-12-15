@@ -130,7 +130,8 @@ the repo's `AGENTS.md`. A row you leave out uses the default in
 | "Unknown skill" for a `core:` name | The repo uses names from 0.7. Rerun `scripts/init-repo.sh` and use the rename table in the README. |
 | The agent keeps asking for the same fact | Add the fact to the repo's `AGENTS.md`. |
 | `dev-prove` cannot start the app | Run `/estack:create-verification-skill`. |
-| Helper agents ignore the rules | The helper hook needs `jq` or `python3` on your machine. |
+| Helper agents ignore the rules | The rules hook needs `jq` or `python3` on your machine. In Copilot CLI, the built-in `general-purpose` agent never starts the helper hook. Use another agent type for helpers. |
+| Copilot CLI ignores estack's rules | Run `copilot plugin list` and check that `estack@estack` is enabled and at 0.10.0 or later. Start a new session. |
 | estack did not update | Run `/plugin marketplace update estack`. |
 | Codex loads the rules twice | You trusted estack's hook in Codex. The rules already load from `~/.codex/AGENTS.md`, so answer no when Codex asks to trust the hook. |
 | The same mistake happens twice | Turn it into a check (`estack:principle-turn-lessons-into-checks`). If it belongs in estack, change estack. Every repo gets the fix next session. |

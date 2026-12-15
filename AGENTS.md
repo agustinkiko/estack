@@ -7,8 +7,8 @@ one home.
 
 | Thing | One home |
 |---|---|
-| Rules for every session | `rules.md` (loaded by `hooks/hooks.json`) |
-| Extra rules for helper agents | `worker.md` (added to `rules.md` for each helper by `hooks/subagent-start.sh`) |
+| Rules for every session | `rules.md` (loaded by `hooks/load-rules.sh`, run from `hooks/hooks.json`) |
+| Extra rules for helper agents | `worker.md` (added to `rules.md` for each helper by `hooks/load-rules.sh`) |
 | Helper agents, if one is ever needed | one file each in `agents/`. See "When to add a helper agent". |
 | Playbooks for estack-mode | `skills/estack-mode/playbooks/` |
 | Codex copy of the rules | generated into `~/.codex/AGENTS.md` by `scripts/codex-setup.sh`. Never edit it. |

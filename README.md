@@ -88,7 +88,7 @@ sets these models per repo.
 `estack:deploy` is one procedure for every platform. The process for each
 platform lives in `skills/deploy/platforms/`. The commands,
 hosts, and paths live in each repo's `AGENTS.md`. Platforms: `compose-ssh` (home lab),
-`compose-release-ssh` (one folder per release), `k3s-flux` (Kubernetes with Flux image automation), `railway`, `vercel`.
+`compose-release-ssh` (one folder per release), `k3s-flux` (Kubernetes with Flux image automation), `argocd-helm` (Kubernetes with Argo CD and Helm values in a GitOps repo), `terraform-pipeline` (Terraform or Terragrunt planned and applied by CI), `railway`, `vercel`.
 Add more with `_template.md`.
 
 ## Connect a repo
@@ -119,6 +119,22 @@ If Codex asks you to trust estack's hook, answer no. The rules already
 load from `AGENTS.md`, and a yes loads them twice.
 
 Each repo's own `AGENTS.md` works in Codex with no setup.
+
+## Use in Copilot CLI
+
+Copilot CLI reads this marketplace, the skills, and the hooks as they
+are. The hooks print the rules under the key each tool reads, so Copilot
+loads them once with no extra script:
+
+```bash
+copilot plugin marketplace add agustinkiko/estack
+copilot plugin install estack@estack
+```
+
+Update with `copilot plugin update estack@estack`. Copilot reads each
+repo's `AGENTS.md`. To set Repo settings for repos you do not own, put
+the "Repo settings" table in a Copilot instructions file that covers
+them, such as a workspace `.github/copilot-instructions.md`.
 
 ## Install by hand
 

@@ -30,8 +30,10 @@ default from `rules.md`.
    - `<helper model>`: the model for helper agents.
    - `<arena runners>`: one runner per model in the list.
    - `<arena judge>`: the model that scores arena runs.
-   Model values are Agent `model` names: `fable`, `opus`, `sonnet`,
-   `haiku`, or `inherit` (the main session's model).
+   Model values are agent `model` names your tool accepts: `fable`,
+   `opus`, `sonnet`, or `haiku` in Claude Code, a model ID such as
+   `claude-opus-5.5` in Copilot CLI, or `inherit` (the main session's
+   model).
 2. Ask which rows they want to change. Do not ask about the rest.
 3. For each row they name, give two options and say which one you
    recommend and why. Prefer the default unless the repo shows a reason
