@@ -24,6 +24,9 @@ never the default values.
 | `<base branch>` | `main` |
 | `<branch name>` | `agent/<task>` |
 | `<worktree folder>` | `../worktrees/<task>` |
+| `<commit title>` | Conventional Commits: `type(scope): subject` |
+| `<PR title>` | the same format as `<commit title>` |
+| `<PR state>` | `ready` (or `draft`) |
 | `<proof folder>` | `.artifacts/<task>` |
 | `<docs home>` | the repo's `docs/` folder |
 | `<writing skill>` | `estack:unslop` |

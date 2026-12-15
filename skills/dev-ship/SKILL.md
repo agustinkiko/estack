@@ -5,8 +5,9 @@ description: Use when a code change is done and proven and the task calls for a 
 
 # Dev ship
 
-`<base branch>`, `<proof folder>`, `<writing skill>`, and
-`<decisions file>` come from the repo settings in estack `rules.md`.
+`<base branch>`, `<proof folder>`, `<writing skill>`, `<decisions file>`,
+`<commit title>`, `<PR title>`, and `<PR state>` come from the repo
+settings in estack `rules.md`.
 
 1. **Self-review** `git diff origin/<base branch>...HEAD`. Remove debug code, dead
    code, secrets, and files outside the task. Run
@@ -30,13 +31,14 @@ description: Use when a code change is done and proven and the task calls for a 
      ```
 
    Rerun the checks on the last commit.
-3. **Write the messages.** Titles use Conventional Commits:
-   `type(scope): subject`. Types are `feat`, `fix`, `docs`, `refactor`,
+3. **Write the messages.** Titles follow `<commit title>`. For
+   Conventional Commits, types are `feat`, `fix`, `docs`, `refactor`,
    `test`, `perf`, and `chore`. The subject is imperative with no period.
    A body never repeats its title. Apply `<writing skill>`.
 4. **Push**: `git push -u origin <branch>`. After rebasing a pushed
    branch, add `--force-with-lease`.
-5. **Open the PR ready for review**, not as a draft. Use the repo's PR
+5. **Open the PR** in `<PR state>`. Add `--draft` to the command below
+   when it is `draft`. Use the repo's PR
    template if it has one. Otherwise use this body. Keep it under about
    40 lines and drop any empty section except Scope:
 
@@ -57,7 +59,7 @@ description: Use when a code change is done and proven and the task calls for a 
    ```
 
    ```bash
-   gh pr create --base <base branch> --title "<type(scope): subject>" --body-file <body.md>
+   gh pr create --base <base branch> --title "<PR title>" --body-file <body.md>
    ```
 
    Put screenshots or video after the sections.

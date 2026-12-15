@@ -22,11 +22,14 @@ Every runner gets the same prompt, so the prompt is the contract.
 2. Write a rubric: 3 to 6 concrete, gradeable criteria for success on
    this task. Only you and the judge see it. Runners see only the task.
 3. Take one runner per model in `<arena runners>`. Each value is an
-   Agent `model`: `fable`, `opus`, `sonnet`, or `haiku`. `inherit` means
-   leave `model` out. Repeat a model for more runners when the work is
-   mostly generation.
-4. Start each runner with `isolation: "worktree"`, so each gets its own
-   git worktree and no two runners write the same files.
+   agent `model` your tool accepts: `fable`, `opus`, `sonnet`, or `haiku`
+   in Claude Code, or a model ID such as `claude-opus-5.5` in Copilot
+   CLI. `inherit` means leave `model` out. Repeat a model for more
+   runners when the work is mostly generation.
+4. Give each runner its own git worktree, so no two runners write the
+   same files. In Claude Code, start it with `isolation: "worktree"`. If
+   your tool has no such option, run `git worktree add` per runner and
+   put the path in its brief.
 
 ## 2. Fan out
 
