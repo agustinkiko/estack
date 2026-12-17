@@ -61,6 +61,18 @@ One section per row above. The exact commands for this repo. estack's
 <command that returns to <version>>
 ```
 
+## Investigation sources
+
+Where `estack:devops-investigate` looks. Read-only access is enough.
+
+| Source | Value |
+|---|---|
+| Monitoring | `<tool and how to sign in>` |
+| Kubernetes contexts | `<env>`: `<context>` |
+| Cloud accounts | `<env>`: `<subscription or project>` |
+| Pipelines | `<CI/CD tool and project>` |
+| Tickets and wiki | `<tool and project key>` |
+
 ## Checks
 
 - `<lint command>`
