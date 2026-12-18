@@ -42,6 +42,8 @@ Questions and reviews need no branch. Ask them directly.
 | You say | Skill |
 |---|---|
 | "Production is down" or "this is erroring" | `estack:incident` |
+| "Why did this alert fire?" without touching anything | `estack:devops-investigate` |
+| "Explain this like I'm 10" or "/bro" | `estack:bro` |
 | "Deploy this" or "change this env var" | `estack:deploy` |
 | A Terraform, Kubernetes, or CI change | `estack:change` |
 | "What could this break?" | `estack:blast-radius` |

@@ -56,8 +56,8 @@ a fork.
 
 | Group | Skills |
 |---|---|
-| Workflow | `dev-start`, `dev-prove`, `dev-ship`, `deploy`, `change`, `incident`, `decisions`, `tdd`, `blast-radius`, `technical-writing`, `unslop` |
-| Mode and tools | `estack-mode`, `arena`, `catchup`, `in-your-own-words`, `create-verification-skill`, `setup-estack` |
+| Workflow | `dev-start`, `dev-prove`, `dev-ship`, `deploy`, `change`, `incident`, `devops-investigate`, `decisions`, `tdd`, `blast-radius`, `technical-writing`, `unslop` |
+| Mode and tools | `estack-mode`, `arena`, `catchup`, `in-your-own-words`, `bro`, `create-verification-skill`, `setup-estack` |
 | Languages | `typescript-best-practices`, `python-best-practices` |
 | Principles: before you code | `principle-compare-options-first`, `principle-shape-data-first`, `principle-smallest-diff`, `principle-move-callers-then-delete` |
 | Principles: while you code | `principle-check-data-at-the-edge`, `principle-let-types-catch-bugs`, `principle-easy-to-follow`, `principle-why-only-comments`, `principle-safe-to-rerun` |

@@ -1,6 +1,6 @@
 {
   "name": "estack",
-  "version": "0.11.0",
-  "description": "Shared rules and skills for every repo: branches, TDD, proof, blast radius, PRs, deploys, infra changes, incidents, decisions, an opt-in playbook mode, arena, catch-ups, play-backs, verify skills, TypeScript and Python rules, docs and plain writing.",
+  "version": "0.12.0",
+  "description": "Shared rules and skills for every repo: branches, TDD, proof, blast radius, PRs, deploys, infra changes, incidents, read-only investigations, decisions, an opt-in playbook mode, arena, catch-ups, play-backs, plain-language explanations, verify skills, TypeScript and Python rules, docs and plain writing.",
   "author": { "name": "agustinkiko" }
 }

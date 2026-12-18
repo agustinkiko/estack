@@ -29,7 +29,8 @@ step 5. Do not debug in production while users are hurting.
 ## 4. Find the cause
 
 Follow `estack:principle-fix-root-causes`. Read logs around the start time
-and find the first error, not the loudest. Fix it through the code change
+and find the first error, not the loudest. For a read-only dig across
+monitoring, clusters, cloud, and pipelines, use `estack:devops-investigate`. Fix it through the code change
 workflow.
 
 ## 5. Write the note

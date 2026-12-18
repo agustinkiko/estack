@@ -57,12 +57,14 @@ Questions, reviews, and research need no branch, commit, or PR.
 | A doc page: README, how-to, runbook, reference, RFC | `estack:technical-writing`, then `<writing skill>` (`estack:unslop` unless the repo sets another) |
 | Deploy or live config change | `estack:deploy` |
 | Something is broken | `estack:incident` |
+| Diagnose an outage, alert, or failed deploy or pipeline, with no fix wanted | `estack:devops-investigate` |
 | Infrastructure or pipeline change | `estack:change` |
 | Long run, a choice worth keeping, or a "why" question | `estack:decisions` |
 | The user types /estack-mode or asks for estack mode | `estack:estack-mode` |
 | Several valid shapes, or the user asks for an arena | `estack:arena` |
 | The user asks to catch up, or a long run ends | `estack:catchup` |
 | A brain dump, or the user asks you to play back what they said | `estack:in-your-own-words` |
+| The user types /bro or asks for ELI5, plain English, or a non-technical summary | `estack:bro` |
 | No scripted way to start and drive the app for proof | `estack:create-verification-skill` |
 | Connect a repo, or change its estack settings | `estack:setup-estack` |
 | Any text a person reads | `<writing skill>` (`estack:unslop` unless the repo sets another) |
